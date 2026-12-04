@@ -110,3 +110,5 @@
 {"date": "2026-12-01", "symbol": "KAYNES.NS", "direction": "SELL", "entry_price": 2737.6}
 {"date": "2026-12-03", "symbol": "ICICIBANK.NS", "direction": "BUY", "entry_price": 1650.0}
 {"date": "2026-12-03", "symbol": "TRITURBINE.NS", "direction": "SELL", "entry_price": 458.75}
+{"date": "2026-12-04", "symbol": "MAHABANK.NS", "direction": "BUY", "entry_price": 97.67}
+{"date": "2026-12-04", "symbol": "HYUNDAI.NS", "direction": "SELL", "entry_price": 1964.0}
