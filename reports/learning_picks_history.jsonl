@@ -115,3 +115,5 @@
 {"date": "2026-12-07", "symbol": "MAHABANK.NS", "direction": "BUY", "entry_price": 97.67}
 {"date": "2026-12-07", "symbol": "HYUNDAI.NS", "direction": "SELL", "entry_price": 1964.0}
 {"date": "2026-12-08", "symbol": "GESHIP.NS", "direction": "BUY", "entry_price": 1714.5}
+{"date": "2026-12-10", "symbol": "GAIL.NS", "direction": "BUY", "entry_price": 200.78}
+{"date": "2026-12-10", "symbol": "3MINDIA.NS", "direction": "SELL", "entry_price": 27945.0}
