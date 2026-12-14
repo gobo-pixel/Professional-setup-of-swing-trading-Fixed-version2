@@ -8,13 +8,13 @@
   "risk_score": 0.0,
   "peak_equity": 500000.0,
   "day_start_equity": 500000.0,
-  "current_trading_day": "2026-12-10",
+  "current_trading_day": "2026-12-14",
   "week_start_equity": 500000.0,
-  "current_trading_week": "2026-W50",
+  "current_trading_week": "2026-W51",
   "month_start_equity": 500000.0,
   "current_trading_month": "2026-12",
   "open_positions": {},
   "closed_positions": [],
   "symbol_sector": {},
-  "saved_at": 1796928939.3925743
+  "saved_at": 1797278431.034439
 }
