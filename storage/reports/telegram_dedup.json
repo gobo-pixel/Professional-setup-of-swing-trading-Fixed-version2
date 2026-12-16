@@ -5,6 +5,11 @@
     "bhavcopy_status::2026-12-16",
     "scan_completed::2026-12-16::13:04:42.482605",
     "mi_summary_empty::2026-12-16 15:03:16.976383",
-    "mi_summary_empty::2026-12-16 19:25:52.518803"
+    "mi_summary_empty::2026-12-16 19:25:52.518803",
+    "paper_trading_started::2026-12-16::20:21:52.852353",
+    "monitoring_summary_empty::2026-12-16::20:21:53.673741",
+    "portfolio_summary::2026-12-16::20:21:54.451203",
+    "analysis_summary::2026-12-16::20:21:56.832824",
+    "learning_summary::2026-12-16::20:22:02.674903"
   ]
 }
