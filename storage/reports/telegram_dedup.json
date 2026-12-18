@@ -1,6 +1,11 @@
 {
   "2026-12-18": [
     "mi_summary_empty::2026-12-18 06:22:21.898245",
-    "mi_summary_empty::2026-12-18 14:36:04.607788"
+    "mi_summary_empty::2026-12-18 14:36:04.607788",
+    "paper_trading_started::2026-12-18::15:32:25.663049",
+    "monitoring_summary_empty::2026-12-18::15:32:26.350915",
+    "portfolio_summary::2026-12-18::15:32:27.108787",
+    "analysis_summary::2026-12-18::15:32:29.351472",
+    "learning_summary::2026-12-18::15:32:35.478214"
   ]
 }
