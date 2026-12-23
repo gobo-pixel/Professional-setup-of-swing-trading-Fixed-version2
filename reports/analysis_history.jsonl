@@ -67,3 +67,4 @@
 {"date": "2026-12-17", "total_scans": 1000, "buy": 71, "sell": 11, "no_trade": 918, "tier1_buy_pct": 34.1, "tier1_sell_pct": 40.4}
 {"date": "2026-12-18", "total_scans": 500, "buy": 38, "sell": 3, "no_trade": 459, "tier1_buy_pct": 34.0, "tier1_sell_pct": 40.6}
 {"date": "2026-12-21", "total_scans": 500, "buy": 39, "sell": 4, "no_trade": 457, "tier1_buy_pct": 35.0, "tier1_sell_pct": 40.8}
+{"date": "2026-12-23", "total_scans": 500, "buy": 31, "sell": 11, "no_trade": 458, "tier1_buy_pct": 35.6, "tier1_sell_pct": 40.2}
