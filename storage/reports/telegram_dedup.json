@@ -1,6 +1,11 @@
 {
   "2027-01-01": [
     "mi_summary_empty::2027-01-01 07:28:34.745245",
-    "mi_summary_empty::2027-01-01 16:07:57.704000"
+    "mi_summary_empty::2027-01-01 16:07:57.704000",
+    "paper_trading_started::2027-01-01::17:20:49.388649",
+    "monitoring_summary_empty::2027-01-01::17:20:49.969936",
+    "portfolio_summary::2027-01-01::17:20:50.530916",
+    "analysis_summary::2027-01-01::17:20:53.018488",
+    "learning_summary::2027-01-01::17:21:00.229659"
   ]
 }
